@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Walid Mallat 👋
 
-<!--
-**walidmallat/walidmallat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Integration Engineer | CI/CD | Python | DevOps
 
-Here are some ideas to get you started:
+I am a Software Integration Engineer interested in
+software automation, CI/CD engineering, and reproducible
+development environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+- Programming: Python, Shell, SQL
+- CI/CD: GitLab CI/CD, Jenkins
+- Version Control: Git, GitLab
+- Python Tooling: uv, pytest, Sphinx
+- DevOps: Docker, Nix
+- Networking: TCP/IP, Ethernet, Wi-Fi
+
+## 🚀 Projects
+
+- Python Tooling (uv / Nix)
+- CI/CD Engineering
+- Network Validation
+
+## 📫 Connect with me
+
+- LinkedIn: [Walid Mallat](https://www.linkedin.com/in/walidmallat)
